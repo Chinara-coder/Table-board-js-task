@@ -1,0 +1,89 @@
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #58788d;
+  color: #fff;
+  margin: 0;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+h1 {
+  color: rgb(240, 244, 244);
+  margin-bottom: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+}
+
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table thead th {
+  background: #000a09;
+  padding: 14px;
+  text-align: left;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.table thead th:hover {
+  color: #4db8ff;
+}
+
+.table tbody tr {
+  background: #1d2027;
+  transition: 0.2s ease;
+}
+
+.table tbody tr:hover {
+  background-color: #262b34;
+}
+
+.table td {
+  padding: 14px;
+  border-bottom: 1px solid #2b303b;
+  font-size: 14px;
+}
+
+
+.search{
+    position: relative;
+    width: 60px;
+    height: 60px;
+    background-color: #e4e7ef;
+    border-radius: 60px;
+    transition: 0.5s;
+    color: #fff;
+}
+
+
+.table-header .input-group input{
+    padding: 8px;
+    gap: 24px;
+    margin: 24px;
+    margin-left: 0px;
+    border-radius: 8px;
+    stroke: #2b303b;
+    
+    
+}
+
+
+.table-header .input-group :hover{
+    background-color: #ccede3;
+    box-shadow: 0.1rem .4rem #1d2027                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 ;
+}
+
+
+.hide {
+  display: none;
+}
